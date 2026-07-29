@@ -1,6 +1,4 @@
 # secrets
-.env
-.env.*
 !.env.example
 *.pem
 
@@ -18,6 +16,7 @@ circuits/membership.circom
 # app/public/circuits/ is populated by `npm run sync-circuit` (see
 # app/scripts/sync-circuit.mjs) from circuits/build/ — same reasoning.
 app/public/circuits/
+temp_auto_push.bat
 
 # rust
 target/
@@ -39,3 +38,6 @@ scratch/
 .agents/
 issue.md
 skills-lock.json
+.gitignore
+branch_structure.json
+config.bat
